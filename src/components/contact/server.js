@@ -44,5 +44,6 @@ app.post("/send", async (req, res) => {
 });
 
 app.listen(3001, () => {
-  console.log("🚀 Backend server rulează pe http://localhost:3001");
+  console.log("🚀 Backend server rulează pe https://artm2.netlify.app");
+
 });
